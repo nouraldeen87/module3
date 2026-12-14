@@ -1,3 +1,3 @@
 word = input("What you gotta say? : ")
-while word != "STOP":
+while word.upper() != "STOP":
     word = input("I got that! Anything else? : ")
